@@ -4,7 +4,8 @@
  * Evaluation of Home Assistant's Bluetooth options form.
  *
  * Older HA:  data_schema[0] = { name: 'passive', description: { suggested_value: true|false } }
- * Newer HA:  data_schema[0] = { name: 'mode', default: 'auto'|'active'|'passive', selector: {...} }
+ * Newer HA:  data_schema[0] = { name: 'mode', default: 'auto'|'active'|'passive',
+ *              description: { suggested_value: 'auto'|'active'|'passive' }, selector: {...} }
  *
  * The original add-on only knew the old form (suggested_value === true) and therefore
  * always reported "Passive scanning is not enabled" on newer HA versions.

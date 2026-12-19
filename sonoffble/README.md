@@ -12,8 +12,8 @@ It opens the Bluetooth options form (`POST /api/config/config_entries/options/fl
 `data_schema[0].description.suggested_value === true`.
 
 Newer Home Assistant versions changed that form: instead of a `passive` checkbox there is a
-`mode` selector (`auto` / `active` / `passive`), and the current value is in `default`, not in
-`suggested_value`. The check is therefore always `false`, the add-on reports
+`mode` selector (`auto` / `active` / `passive`), so `suggested_value` is now a string such as
+`"passive"` and never the boolean `true`. The check is therefore always `false`, the add-on reports
 "Bluetooth passive scanning is not enabled", and pairing is blocked even though the mode is *Passive*.
 
 In addition, the original leaves the options form open in Home Assistant on every query (every 60 s).

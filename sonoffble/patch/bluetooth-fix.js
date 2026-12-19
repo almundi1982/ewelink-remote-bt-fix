@@ -5,8 +5,8 @@
  *
  * Replaces HA.prototype.queryBluetoothConfig() of the original server
  * (/app/server/src/ha.js). The original:
- *   - only read data_schema[0].description.suggested_value === true  -> newer HA returns
- *     { name: 'mode', default: 'passive' } instead  => the check always failed
+ *   - only accepted data_schema[0].description.suggested_value === true  -> newer HA returns
+ *     a string such as 'passive' there  => the check always failed
  *   - left one options flow open in HA per query (every 60 s)
  *
  * The new version reads the mode correctly, aborts the flow again, and falls back to the
