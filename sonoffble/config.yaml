@@ -1,0 +1,46 @@
+---
+name: eWeLink-Remote Gateway (BT-Fix, unofficial)
+version: 0.3.1-btfix1
+slug: ewelink_remote
+description: >-
+  Unofficial eWeLink-Remote Gateway (R5, R5W, S-Mate, S-Mate2) with a fixed
+  Bluetooth passive-scan check for current Home Assistant versions.
+url: https://github.com/iHost-Open-Source-Project/hassio-ihost-addon/tree/master/hassio-ihost-ewelink-remote
+startup: application
+boot: auto
+arch:
+  - armv7
+  - aarch64
+  - amd64
+init: false
+panel_icon: mdi:signal-variant
+panel_title: eWeLink-Remote Gateway
+ingress: true
+ingress_port: 3031
+ingress_stream: true
+host_network: true
+host_dbus: true
+homeassistant_api: true
+hassio_api: true
+hassio_role: admin
+homeassistant: 2025.9.2
+services:
+  - mqtt:need
+map:
+  - type: homeassistant_config
+    read_only: false
+    path: /config
+  - type: addon_config
+    read_only: false
+    path: /server_data
+options:
+  log_level: Info
+  bluetooth_check: passive_or_auto
+  mqtt: {}
+schema:
+  log_level: list(None|Info|Debug)?
+  bluetooth_check: list(passive_or_auto|passive_only|off)?
+  mqtt:
+    server: str?
+    username: str?
+    password: password?

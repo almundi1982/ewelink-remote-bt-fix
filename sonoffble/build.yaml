@@ -1,0 +1,5 @@
+---
+build_from:
+  aarch64: ghcr.io/ihost-open-source-project/hassio-ihost-ewelink-remote-aarch64:0.3.1
+  amd64: ghcr.io/ihost-open-source-project/hassio-ihost-ewelink-remote-amd64:0.3.1
+  armv7: ghcr.io/ihost-open-source-project/hassio-ihost-ewelink-remote-armv7:0.3.1

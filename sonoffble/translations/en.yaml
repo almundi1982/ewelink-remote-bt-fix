@@ -1,0 +1,17 @@
+---
+configuration:
+  log_level:
+    name: Log level
+    description: Log level of the eWeLink-Remote Gateway server.
+  bluetooth_check:
+    name: Bluetooth passive-scan check
+    description: >-
+      passive_or_auto (default): pairing is allowed if Home Assistant's Bluetooth
+      scan mode is "Passive" or "Automatic". passive_only: only "Passive" is
+      accepted. off: skip the check completely (only the presence of a loaded
+      Bluetooth integration is required).
+  mqtt:
+    name: MQTT
+    description: >-
+      Optional MQTT broker override ("server", "username", "password"). Leave
+      empty to use the Home Assistant MQTT service.
