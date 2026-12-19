@@ -30,5 +30,6 @@ Or manually: **Settings → Add-ons → Add-on Store → ⋮ → Repositories**,
 ## License
 
 [MIT](LICENSE). The original add-on repository is also MIT-licensed
-(© 2025 iHost Open Source Project). This repository does not contain the original server code:
-the add-on builds on top of the original Docker image published by iHost.
+(© 2025 iHost Open Source Project). This repository does not contain the original server code
+(it is only distributed as a Docker image). The add-on configuration files are derived from the
+original add-on by iHost Open Source Project (MIT), and the add-on builds on top of that image.
